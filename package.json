@@ -1,0 +1,33 @@
+{
+  "name": "secure-local-rag-node",
+  "version": "1.0.0",
+  "description": "A Privacy-First, Fully Offline Retrieval-Augmented Generation System - Node.js Implementation",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "rag",
+    "privacy",
+    "ai",
+    "vector-database",
+    "ollama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "pgvector": "^0.1.8",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0",
+    "ollama": "^0.5.0",
+    "@xenova/transformers": "^2.10.0",
+    "cors": "^2.8.5"
+  }
+}
