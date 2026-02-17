@@ -134,16 +134,3 @@ Secure-Local-RAG-Node/
 ## 🔒 Security Note
 
 This project is a proof-of-concept for secure AI. While it implements redaction, always validate privacy controls before using with production sensitive data.
-
-## 🆚 Differences from Java Version
-
-This Node.js implementation provides the same functionality as the original Java/Spring Boot version with these changes:
-
-- **Express.js** instead of Spring Boot
-- **Transformers.js** for local embeddings instead of Spring AI Transformers
-- **pdf-parse & mammoth** for document parsing instead of Apache Tika
-- **ollama npm package** for LLM integration instead of Spring AI Ollama
-- **Native ES Modules** (import/export) instead of Java packages
-- **Simpler configuration** with `.env` instead of `application.properties`
-
-All core functionality remains identical: RAG-powered chat, PII masking, vector storage, and offline operation.

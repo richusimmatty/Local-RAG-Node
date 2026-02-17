@@ -15,9 +15,14 @@ export async function generateResponse(question, context = '') {
             ? `Context information is below:\n${context}\n\nGiven the context information and not prior knowledge, answer the question: ${question}`
             : question;
 
+        const messages = [
+            { role: 'system', content: process.env.SYSTEM_PROMPT || 'You are a helpful assistant.' },
+            { role: 'user', content: prompt }
+        ];
+
         const response = await ollama.chat({
             model: process.env.OLLAMA_MODEL || 'llama3.1:8b',
-            messages: [{ role: 'user', content: prompt }],
+            messages: messages,
         });
 
         return response.message.content;
